@@ -4,8 +4,6 @@
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/champagnepapi)
 
-## About me
-I'd like to invite people for collaborations with projects...
 
 
 # 💻 Tech Stack:
